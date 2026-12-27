@@ -1,0 +1,6 @@
+-keep class com.venice.btbreaker.Persisted { *; }
+-keep class com.venice.btbreaker.Target { *; }
+-keep class com.venice.btbreaker.Prior { *; }
+-keepclassmembers enum * { *; }
+-keep class android.bluetooth.** { *; }
+-dontwarn org.jetbrains.annotations.**
