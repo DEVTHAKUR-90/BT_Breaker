@@ -28,11 +28,13 @@ class RadioCtl(private val ctx: Context) {
         return back == true
     }
 
-    fun pageOnly() = runCatching { adapter?.scanMode = BluetoothAdapter.SCAN_MODE_CONNECTABLE }.let { }
+    fun pageOnly() {
+        runCatching { adapter?.setScanMode(BluetoothAdapter.SCAN_MODE_CONNECTABLE) }
+    }
 
     fun profileState(profile: Int): Int =
         runCatching { adapter?.getProfileConnectionState(profile) }
-            .getOrDefault(BluetoothProfile.STATE_DISCONNECTED)
+            .getOrNull() ?: BluetoothProfile.STATE_DISCONNECTED
 
     private suspend fun awaitState(want: Int): Boolean = suspendCancellableCoroutine { cont ->
         val rx = object : BroadcastReceiver() {
