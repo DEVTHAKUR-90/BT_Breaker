@@ -1,20 +1,56 @@
-```
+<div align="center">
+<pre>
+        ▄▄
+       ██
+      ██
+   ▄▄▄████▄▄▄
+      ██
+   ▀▀▀████▀▀▀
+      ██
+       ██
+        ▀▀
+
 ██████╗ ████████╗  ██████╗ ██████╗ ███████╗ █████╗ ██╗  ██╗███████╗██████╗
 ██╔══██╗╚══██╔══╝  ██╔══██╗██╔══██╗██╔════╝██╔══██╗██║ ██╔╝██╔════╝██╔══██╗
 ██████╔╝   ██║     ██████╔╝██████╔╝█████╗  ███████║█████╔╝ █████╗  ██████╔╝
 ██╔══██╗   ██║     ██╔══██╗██╔══██╗██╔══╝  ██╔══██║██╔═██╗ ██╔══╝  ██╔══██╗
 ██████╔╝   ██║     ██████╔╝██║  ██║███████╗██║  ██║██║  ██╗███████╗██║  ██║
 ╚═════╝    ╚═╝     ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
-```
+</pre>
 
-> Bluetooth link-disruption lab for Android. Finds devices in range, works out what
-> they are, and fights for the link.
+**Bluetooth link-disruption lab for Android.**
+
+Finds devices in range, works out what they are, and fights for the link.
 
 ![platform](https://img.shields.io/badge/platform-Android%208.0%2B-7FD4FF?style=flat-square)
 ![language](https://img.shields.io/badge/language-Kotlin%202.0-7F52FF?style=flat-square)
 ![ui](https://img.shields.io/badge/ui-Jetpack%20Compose-4285F4?style=flat-square)
 ![network](https://img.shields.io/badge/network-none-4BE3A2?style=flat-square)
 ![license](https://img.shields.io/badge/license-private-FFC24B?style=flat-square)
+
+</div>
+
+```
+─────────────────────────────────────────────────────────────────────────────
+```
+
+## Contents
+
+- [The premise](#the-premise)
+- [Capability tiers](#capability-tiers)
+- [Vectors](#vectors)
+- [Dwell](#dwell)
+- [Learning](#learning)
+- [Classification](#classification)
+- [Screens](#screens)
+- [Architecture](#architecture)
+- [Requirements](#requirements)
+- [Build](#build)
+- [Permissions](#permissions)
+- [Data](#data)
+- [Limits](#limits-stated-plainly)
+- [Roadmap](#roadmap)
+- [Disclaimer](#disclaimer)
 
 ---
 
@@ -104,6 +140,18 @@ Distance is computed from the advertiser's own TX power where available:
 ```
 d = 10 ^ ((P_tx - RSSI) / (10 * n))     n = 2.5 indoors
 ```
+
+---
+
+## Screens
+
+| Tab | Purpose |
+|---|---|
+| **Radar** | Live sweep, blips positioned by measured distance, tier and confidence per device, trace strip underneath |
+| **Watch** | Starred targets, per-device win rate, chase-all |
+| **Matrix** | Learned kind × vector win-rate grid |
+| **Log** | Every attempt, CSV export |
+| **Setup** | Auto-attack, dwell, aggression tier, range gate, radio cycle, drop-all |
 
 ---
 
