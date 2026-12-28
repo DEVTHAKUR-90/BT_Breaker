@@ -1,0 +1,112 @@
+BT BREAKER — PROPRIETARY LICENSE
+Copyright (c) 2026 <YOUR NAME>. All rights reserved.
+
+================================================================================
+1. DEFINITIONS
+================================================================================
+
+"Software" means the source code, build scripts, resources, documentation and
+any accompanying files in this repository.
+
+"Licensor" means the copyright holder named above.
+
+"You" means the individual or single legal entity exercising rights under this
+License.
+
+================================================================================
+2. GRANT OF RIGHTS
+================================================================================
+
+Subject to full compliance with this License, the Licensor grants You a
+worldwide, non-exclusive, non-transferable, royalty-free license to:
+
+  (a) read, study and clone the Software;
+  (b) compile the Software for personal, non-commercial use;
+  (c) install and run compiled builds on devices You own or control;
+  (d) modify the Software for personal, non-commercial use;
+  (e) fork the repository on the hosting platform, provided the fork remains
+      publicly attributed to the Licensor.
+
+================================================================================
+3. RESTRICTIONS
+================================================================================
+
+Except as expressly granted in Section 2, You may NOT:
+
+  (a) redistribute the Software or any compiled build, in source or binary
+      form, to any third party;
+  (b) publish the Software, in whole or in substantial part, on any app store,
+      package registry or distribution platform;
+  (c) sell, sublicense, rent, lease or otherwise commercially exploit the
+      Software;
+  (d) remove, obscure or alter any copyright, attribution or license notice;
+  (e) use the Software, or any derivative of it, to provide a paid service;
+  (f) claim authorship of the Software or of any substantial portion of it.
+
+Commercial use, redistribution and store publication require prior written
+permission from the Licensor.
+
+================================================================================
+4. CONTRIBUTIONS
+================================================================================
+
+Unless separately agreed in writing, any contribution You submit to this
+repository is licensed to the Licensor under the terms of this License, and You
+grant the Licensor a perpetual, irrevocable, worldwide, royalty-free right to
+use, relicense and distribute that contribution.
+
+================================================================================
+5. THIRD-PARTY COMPONENTS
+================================================================================
+
+The Software depends on third-party libraries, including but not limited to
+AndroidX, Jetpack Compose, Kotlin and kotlinx libraries. Those components remain
+under their own licenses, which govern their use. This License does not extend
+to them and does not grant any rights in them beyond what their own licenses
+provide.
+
+Android is a trademark of Google LLC. Bluetooth is a registered trademark of the
+Bluetooth SIG, Inc. This project is not affiliated with, endorsed by or sponsored
+by either.
+
+================================================================================
+6. NO WARRANTY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT.
+
+The Software disturbs Bluetooth links belonging to third parties. No guarantee is
+made that it will connect to, disrupt, hold or take over any particular device,
+or that it will behave consistently across Android versions, vendors or hardware.
+
+================================================================================
+7. LIMITATION OF LIABILITY
+================================================================================
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This includes, without limitation, lost pairings, lost link keys, disrupted audio,
+failed reconnections, battery drain, thermal throttling and any consequence of
+running the Software against hardware You do not own.
+
+================================================================================
+8. TERMINATION
+================================================================================
+
+This License terminates automatically if You breach any of its terms. On
+termination You must cease use and destroy all copies in Your possession. Sections
+4, 6, 7 and 9 survive termination.
+
+================================================================================
+9. GOVERNING LAW
+================================================================================
+
+This License is governed by the laws of <YOUR JURISDICTION>, without regard to its
+conflict-of-law provisions.
+
+================================================================================
