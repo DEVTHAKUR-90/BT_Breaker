@@ -28,13 +28,24 @@ class RadioCtl(private val ctx: Context) {
         return back == true
     }
 
+    /** setScanMode returns boolean, so it is not exposed as a property setter. */
     fun pageOnly() {
-        runCatching { adapter?.setScanMode(BluetoothAdapter.SCAN_MODE_CONNECTABLE) }
+        val a = adapter ?: return
+        runCatching {
+            BluetoothAdapter::class.java
+                .getMethod("setScanMode", Int::class.javaPrimitiveType)
+                .invoke(a, BluetoothAdapter.SCAN_MODE_CONNECTABLE)
+        }
     }
 
-    fun profileState(profile: Int): Int =
-        runCatching { adapter?.getProfileConnectionState(profile) }
-            .getOrNull() ?: BluetoothProfile.STATE_DISCONNECTED
+    fun profileState(profile: Int): Int {
+        val a = adapter ?: return BluetoothProfile.STATE_DISCONNECTED
+        return runCatching {
+            BluetoothAdapter::class.java
+                .getMethod("getProfileConnectionState", Int::class.javaPrimitiveType)
+                .invoke(a, profile) as Int
+        }.getOrDefault(BluetoothProfile.STATE_DISCONNECTED)
+    }
 
     private suspend fun awaitState(want: Int): Boolean = suspendCancellableCoroutine { cont ->
         val rx = object : BroadcastReceiver() {
