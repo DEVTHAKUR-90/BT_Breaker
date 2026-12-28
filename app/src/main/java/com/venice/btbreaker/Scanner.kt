@@ -38,7 +38,10 @@ class Scanner(
     private val le = object : ScanCallback() {
         override fun onScanResult(callbackType: Int, result: ScanResult) {
             val r = result.scanRecord
-            onFound(result.device, Transport.LE, result.rssi, null, r?.appearance, r?.txPowerLevel)
+            val appearance = runCatching {
+                r?.javaClass?.getMethod("getAppearance")?.invoke(r) as? Int
+            }.getOrNull()
+            onFound(result.device, Transport.LE, result.rssi, null, appearance, r?.txPowerLevel)
         }
         override fun onBatchScanResults(results: MutableList<ScanResult>) =
             results.forEach { onScanResult(0, it) }
