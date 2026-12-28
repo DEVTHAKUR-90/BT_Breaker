@@ -279,6 +279,9 @@ links; expect to re-pair things afterwards. Use it on your own gear first.
 
 ---
 
+
 ## License
 
-Private. All rights reserved.
+Proprietary, all rights reserved. Personal and non-commercial use only — no
+redistribution, no store publication, no commercial use without written
+permission. See [LICENSE](LICENSE) for the full terms.
